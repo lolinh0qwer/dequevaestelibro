@@ -23,10 +23,17 @@
     },
     {
       "name": "Novelas contemporáneas, históricas y familiares",
-      "description": "",
+      "description": "Historias de otras épocas, secretos de familia y vidas que se cruzan.",
       "color": "#3dbb8a",
       "icon": "📚",
-      "image": ""
+      "image": "/images/mx4dugbf6pyh-tema-novelas-contemporaneas-historicas-y.jpg"
+    },
+    {
+      "name": "Psicología",
+      "description": "Libros para entender cómo pensamos, sentimos y nos relacionamos.",
+      "color": "#9b6bff",
+      "icon": "🧠",
+      "image": "/images/mx4dugbf5vc6-tema-psicologia.jpg"
     }
   ]
 }
