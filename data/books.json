@@ -61,7 +61,7 @@
       "author": "Isabel Allende",
       "year": "2026",
       "date": "2026-11-26",
-      "featured": true,
+      "featured": false,
       "featuredLabel": "",
       "theme": "Novelas contemporáneas, históricas y familiares",
       "isbn": "",
@@ -145,7 +145,7 @@
       "author": "Stephen R. Covey",
       "year": "2023",
       "date": "2026-12-01",
-      "featured": false,
+      "featured": true,
       "featuredLabel": "",
       "theme": "Hábitos y desarrollo personal",
       "isbn": "",
@@ -153,6 +153,20 @@
       "synopsis": "En Los 7 hábitos de la gente altamente efectiva, Stephen R. Covey propone siete hábitos para organizar tu tiempo, tomar mejores decisiones y mejorar tus relaciones. El libro explica cómo dar prioridad a lo importante, centrarte en lo que puedes cambiar y escuchar a los demás antes de responder.",
       "youtube": "https://youtube.com/shorts/rNqhMFQNeG0?feature=share",
       "amazon": "https://link.amazon/B0bE4BW9e"
+    },
+    {
+      "title": "Los huérfanos",
+      "author": "Carmen Mola",
+      "year": "2026",
+      "date": "2026-12-04",
+      "featured": false,
+      "featuredLabel": "",
+      "theme": "Novela negra y Thriller",
+      "isbn": "",
+      "cover": "/images/mx8rap3tvbbl-los-huerfanos.jpg",
+      "synopsis": "Un asesinato en Madrid lleva a la fiscal Laura Pastor tras la pista de los Huérfanos, tres hombres que crecieron juntos en un orfanato de Belfast y ahora dirigen una red criminal en la Costa del Sol. Al investigar el crimen, Laura descubre que su propia familia guarda secretos que la vinculan con ellos.",
+      "youtube": "https://youtube.com/shorts/ZCTYJKRxOJ8?feature=share",
+      "amazon": "https://link.amazon/B0iPGf1uT"
     }
   ]
 }
