@@ -159,7 +159,7 @@
       "author": "Carmen Mola",
       "year": "2026",
       "date": "2026-12-04",
-      "featured": true,
+      "featured": false,
       "featuredLabel": "",
       "theme": "Novela negra y Thriller",
       "isbn": "",
@@ -349,6 +349,20 @@
       "synopsis": "En El poder de confiar en ti, Curro Cañete propone reflexiones y ejercicios para ganar confianza, aclarar qué quieres y dar el primer paso hacia ello.",
       "youtube": "https://youtube.com/shorts/6PGGtO2_27U?feature=share",
       "amazon": "https://link.amazon/B02QWAj3g"
+    },
+    {
+      "title": "Los cuatro acuerdos",
+      "author": "Miguel Ruiz",
+      "year": "1998",
+      "date": "2026-12-17",
+      "featured": true,
+      "featuredLabel": "",
+      "theme": "Desarrollo personal y autoayuda",
+      "isbn": "",
+      "cover": "/images/mxrprdhhiwa1-los-cuatro-acuerdos.jpg",
+      "synopsis": "En Los cuatro acuerdos, Miguel Ruiz propone cuatro compromisos para vivir con más calma y mejorar tus relaciones: cuidar tus palabras, no tomarte nada personalmente, evitar las suposiciones y hacer lo mejor que puedas cada día.",
+      "youtube": "https://youtube.com/shorts/izZihMo59_Y?feature=share",
+      "amazon": "https://link.amazon/B02ZkMVHt"
     }
   ]
 }
